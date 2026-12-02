@@ -5,16 +5,14 @@
 
 Neste FORK foram adicionados/modificados os seguintes arquivos:
 
-| Arquivo | Comentario |
-|vulnerability-analysis\SKILL.MD|Skill de Segurança|
-|vulnerability-analysis\README.MD|Vulnerability Analysis Skill|
-|agent\knowledge\security-basics.md|Porção sobre Segurança da Informação|
-|agent\persona.md|adicionada "Especializaçõ em Segurança"|
-|AGENTS.MD|adicionada "Security Sills"|
+| Arquivo | Comentario | 
+|:-------- |:--------:| 
+| vulnerability-analysis\SKILL.MD     | Skill de Segurança   | 
+| vulnerability-analysis\README.MD | Vulnerability Analysis Skill |
+| agent\knowledge\security-basics.md | Porção sobre Segurança da Informação |
+| agent\persona.md | adicionada "Especializaçõ em Segurança" |
+| AGENTS.MD | adicionada "Security Sills" |
 
-
-
----
 ----
 
 🙌 Créditos
