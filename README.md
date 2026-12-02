@@ -1,6 +1,22 @@
-# 🤖 DIO Agent
+# 🤖 DIO Agent com Security Skills
 
-> Seu mentor com Inteligência Artificial para aprender mais e melhor na [DIO](https://dio.me).
+> Este é um fortk do DIO Agent, com habilidades de segurança adicionadas.
+> Foi gerado como parte da formação bootcamp "Santander - Cibersegurança do Zero a prática"
+
+Neste FORK foram adicionados/modificados os seguintes arquivos:
+
+| Arquivo | Comentario |
+|vulnerability-analysis\SKILL.MD|Skill de Segurança|
+|vulnerability-analysis\README.MD|Vulnerability Analysis Skill|
+|agent\knowledge\security-basics.md|Porção sobre Segurança da Informação|
+|agent\persona.md|adicionada "Especializaçõ em Segurança"|
+|AGENTS.MD|adicionada "Security Sills"|
+
+
+
+---
+----
+
 
 O **DIO Agent** é um agente de IA que acompanha você na sua jornada de estudos. Ele conhece as experiências da DIO (Bootcamps, Formações, Cursos, Desafios e muito mais) e ajuda você a estudar, praticar e planejar a sua carreira.
 
